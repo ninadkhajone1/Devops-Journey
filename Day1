@@ -1,0 +1,24 @@
+# Day 1: Linux Basics and Bandit Wargame
+
+## Setup
+- Created the `devops-journey` repository on GitHub
+- Set up a Linux terminal (WSL2 / Killercoda)
+
+## Commands Practiced
+- Navigation and files: `pwd`, `ls -la`, `mkdir`, `cd`, `touch`, `cp`, `mv`, `rm`
+- Viewing and system info: `cat`, `echo`, `whoami`, `uname -a`, `df -h`, `free -h`, `ps aux`
+- Remote access: `ssh` (used with a custom port, `-p 2220`)
+
+## Bandit (Levels 0 to 7)
+Concepts learned:
+- Reading files with special names:
+  - A file named `-` is read with `cat ./-` (the `./` prefix stops it being treated as an option or stdin)
+  - Filenames with spaces need quotes, e.g. `cat "file name"`
+- Hidden files are listed with `ls -a`
+- `file ./*` identifies the type of every file in a directory
+- `find` to search by size, owner and group, e.g. `find / -user <name> -size 33c 2>/dev/null`
+- `2>/dev/null` hides permission-denied errors
+- `grep` to search for a keyword inside a file
+
+## Doubts
+- Difference between `./*` (all files in the current directory) and a single file path
